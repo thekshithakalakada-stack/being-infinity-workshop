@@ -25,3 +25,18 @@ h1{
     background-color: burlywood;
     cursor: pointer;
 }
+
+.navbar{
+    border: 2px solid black;
+    padding: 15px;
+}
+
+.navbar a{
+    padding: 15px;
+    text-decoration: ;
+}
+
+.navbar{
+
+    background-color: black;
+}
